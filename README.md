@@ -3,10 +3,10 @@
 ### Computational Genomicist | Ph.D. Candidate, Bioengineering @ Northeastern University (Genome Technology Lab)
 
 I work at the intersection of molecular genetics and data science, focusing on:
+- Machine learning / deep learning for signal, sequence and image data
 - Nanopore sequencing signal analysis (DNA, RNA, and protein)
-- DNA/RNA modification detection validation and benchmarking
-- Rare disease genomics and epigenetic discovery (Methylation, SV, STR)
-- Machine learning / deep learning for signal processing and pathology image processing
+- DNA/RNA modification detection model validation and benchmarking
+- Rare disease genomics and epigenetic discovery (Methylation, variants)
 
 <!--
 **nedaghohabi/nedaghohabi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
